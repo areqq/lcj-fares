@@ -215,6 +215,10 @@
   "name": "Newcastle",
   "country": "gb"
  },
+ "NRN": {
+  "name": "Düsseldorf-Weeze",
+  "country": "de"
+ },
  "OLB": {
   "name": "Olbia",
   "country": "it"
