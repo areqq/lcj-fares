@@ -31,6 +31,10 @@
   "name": "Birmingham",
   "country": "gb"
  },
+ "BIO": {
+  "name": "Bilbao",
+  "country": "es"
+ },
  "BLQ": {
   "name": "Bolonia",
   "country": "it"
