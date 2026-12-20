@@ -358,5 +358,9 @@
  "ZAD": {
   "name": "Zadar",
   "country": "hr"
+ },
+ "ZAZ": {
+  "name": "Saragossa",
+  "country": "es"
  }
 }
